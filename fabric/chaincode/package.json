@@ -1,0 +1,13 @@
+{
+  "name": "matiru-fabric",
+  "description": "Matiru Chaincode",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "fabric-chaincode-node start"
+  },
+  "dependencies": {
+    "fabric-contract-api": "^2.5.8",
+    "fabric-shim": "^2.5.8"
+  }
+}
